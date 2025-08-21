@@ -1,0 +1,10 @@
+services:
+  # Define the gRPC hello-world service.
+  greeter-service:
+    # Build the image from the Dockerfile in the current directory.
+    build: .
+    # Name the container for easy reference.
+    container_name: go-grpc-hello-world
+    ports:
+      # Map the host port 50051 to the container port 50051.
+      - "50051:50051"
